@@ -1,0 +1,84 @@
+# --------------------
+# Python / Flask
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+instance/
+.env
+.env.*
+.venv
+venv/
+ENV/
+*.log
+*.pot
+*.pyc
+*.pkl
+*.sqlite
+*.egg-info/
+dist/
+build/
+*.bak
+.DS_Store
+
+# Flask specific
+*.pid
+*.swp
+*.lock
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.cache/
+
+# Model / Data files
+*.h5
+*.pt
+*.pth
+*.pkl
+*.model
+*.bin
+*.csv
+*.jsonl
+*.pdf
+
+# --------------------
+# Node / React
+# --------------------
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/dist/
+frontend/build/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/out/
+frontend/yarn-error.log
+frontend/npm-debug.log*
+frontend/package-lock.json
+frontend/yarn.lock
+
+# --------------------
+# IDE / OS
+# --------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+Thumbs.db
+.DS_Store
+*.swp
+
+# --------------------
+# Render / Deployment
+# --------------------
+.render-build/
+.vercel/
+*.tar.gz
+*.zip

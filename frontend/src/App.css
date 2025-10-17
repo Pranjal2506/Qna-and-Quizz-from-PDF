@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Quizz component styles */
+.quiz-wrapper {
+	padding-left: 12px;
+	padding-right: 12px;
+}
+.quiz-card {
+	border: 1px solid rgba(16,24,40,0.04);
+}
+.progress {
+	border-radius: 9999px;
+}
+.progress-bar {
+	transition: width 300ms ease;
+}
+.option-card {
+	border: 1px solid #eef2ff;
+}
+.option-selected {
+	background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(59,130,246,0.04));
+	border-color: rgba(99,102,241,0.6);
+}
+.option-card .option-radio {
+	accent-color: #4f46e5;
+	width: 18px;
+	height: 18px;
+}
+.btn-primary {
+	background: linear-gradient(90deg,#06b6d4,#3b82f6);
+	color: white;
+	padding: 8px 14px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+	box-shadow: 0 6px 18px rgba(59,130,246,0.12);
+}
+.btn-secondary {
+	background: white;
+	border: 1px solid #e6e6f0;
+	padding: 8px 12px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+.btn-submit {
+	background: linear-gradient(90deg,#34d399,#10b981);
+	color: white;
+	padding: 8px 14px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+}
+.loader {
+	width: 48px;
+	height: 48px;
+	margin: 0 auto;
+	border-radius: 9999px;
+	background: conic-gradient(#3b82f6, #60a5fa, #34d399, #3b82f6);
+	animation: spin 1.2s linear infinite;
+}
+@keyframes spin {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+.score-modal {
+	background: rgba(2,6,23,0.45);
+}
+
+/* Feedback states */
+.option-card.option-correct {
+	border-color: #10b981;
+	background: rgba(16,185,129,0.06);
+}
+.option-card.option-wrong {
+	border-color: #ef4444;
+	background: rgba(239,68,68,0.06);
+}
+.option-card.locked {
+	pointer-events: none;
+	opacity: 0.95;
+}
+
+/* stronger feedback colors for environments where inline styles may be ignored */
+.option-card.option-correct {
+	background-color: #ecfdf5 !important;
+	border-color: #10b981 !important;
+}
+.option-card.option-wrong {
+	background-color: #fff1f2 !important;
+	border-color: #ef4444 !important;
+}
