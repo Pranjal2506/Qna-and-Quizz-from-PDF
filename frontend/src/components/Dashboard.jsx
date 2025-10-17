@@ -17,7 +17,7 @@ const Dashboard = () => {
       if (!token) return navigate('/');
 
       try {
-        const res = await axios.get('http://127.0.0.1:5000/protected', {
+        const res = await axios.get('https://qna-and-quizz-from-pdf.onrender.com/protected', {
           headers: { Authorization: `Bearer ${token}` },
         });
         if (mounted) setUser(res.data.username || '');
@@ -44,7 +44,7 @@ const handleFileChange = async (e) => {
 
     setUploading(true);
     try {
-      const res = await axios.post("http://127.0.0.1:5000/upload_pdf", formData, {
+      const res = await axios.post("https://qna-and-quizz-from-pdf.onrender.com/upload_pdf", formData, {
         headers: {
           "Content-Type": "multipart/form-data",
         },
