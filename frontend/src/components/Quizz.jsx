@@ -19,7 +19,7 @@ const Quizz = () => {
     let mounted = true;
     const fetchQuiz = async () => {
       try {
-        const response = await axios.post("http://127.0.0.1:5000/loadquiz");
+        const response = await axios.post("https://qna-and-quizz-from-pdf.onrender.com/loadquiz");
         if (!mounted) return;
         setQuizData(response.data.quiz || []);
       } catch (error) {

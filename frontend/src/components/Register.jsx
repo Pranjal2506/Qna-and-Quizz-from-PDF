@@ -10,7 +10,7 @@ const Login = () => {
 
     const handleRegister = async ()=>{
         try{
-            const res = await axios.post("http://127.0.0.1:5000/register", {
+            const res = await axios.post("https://qna-and-quizz-from-pdf.onrender.com/register", {
                 username: Username,
                 password: Password
             });

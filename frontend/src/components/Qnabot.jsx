@@ -21,7 +21,7 @@ const Qnabot = () => {
       const form = new FormData();
       form.append("query", query);
 
-      const res = await axios.post("http://127.0.0.1:5000/queryans", form, {
+      const res = await axios.post("https://qna-and-quizz-from-pdf.onrender.com/queryans", form, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

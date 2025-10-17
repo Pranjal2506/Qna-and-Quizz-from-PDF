@@ -10,7 +10,7 @@ const Login = () => {
 
   const handleLogin = async ()=>{
     try{
-        const res = await axios.post("http://127.0.0.1:5000/login", { username, password }, { withCredentials: true });
+        const res = await axios.post("https://qna-and-quizz-from-pdf.onrender.com/login", { username, password }, { withCredentials: true });
         localStorage.setItem('token', res.data.access_token);
         localStorage.setItem('username', res.data.username);
         console.log(res);
